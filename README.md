@@ -10,31 +10,32 @@ Blog: [b.lcm.lat](https://b.lcm.lat/)
 
 My fish config (have a look around, it's cool): https://github.com/LeoMerlino/fish-config 
 
-Purely hand-written code found in my personal repositories, no AI slop!
+Purely hand-written code/scripts found in my personal repositories, no AI slop!
 
 I am **Larry Verified** <img align="center" width="48" height="32" alt="image" src="https://github.com/user-attachments/assets/250dff2e-0827-4b77-bdfd-a439c5d3dbcd" />
 
 
 I also love **self-hosting** things...
 
-Things I self-host (almost all on Docker):
+Things I self-host (all on Docker):
+* Stalwart and Bulwark email
 * Grafana dashboard (Caddy, Docker (via cAdvisor), DIY IoT CO2/hum/temp sensor, Navidrome and Nextcloud metrics all via Prometheus)
-* Stalwart email
-* Custom Alpine QEMU VM running Deluge WebUI and VPN
+* Home assistant
+* Vaultwarden password manager
 * Custom isolated Docker container running SSH server for SFTP access
 * Nextcloud
 * Blog
 * WireGuard
 * Vaultwarden
 * copyparty file share
-* MySpeed network speed analysis
 * Immich photo library
 * Pi-hole
-* Owntone server + AirConnect & Shairport Sync
 * Syncthing
 * Mumble VoIP server
 * Navidrome media server
-* Slskd
+* slskd
+* Karakeep
+* LunaMultiplayer
 * More to come...
 
 `EOF`
