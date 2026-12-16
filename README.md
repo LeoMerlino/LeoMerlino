@@ -12,7 +12,7 @@ My fish config (have a look around, it's cool): https://github.com/LeoMerlino/fi
 
 Purely hand-written code found in my personal repositories, no AI slop!
 
-I am **Larry Verified** <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/4b670695-d06d-42b6-8908-406cabba4993" />
+I am **Larry Verified** <img align="center" width="48" height="32" alt="image" src="https://github.com/user-attachments/assets/250dff2e-0827-4b77-bdfd-a439c5d3dbcd" />
 
 
 I also love **self-hosting** things...
